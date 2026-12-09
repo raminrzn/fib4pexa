@@ -1,0 +1,158 @@
+[
+ {
+  "id": "paper example 1",
+  "input": {
+   "age": 45,
+   "ast": 110,
+   "alt": 100,
+   "platelets": 99
+  },
+  "fib4": 5.0,
+  "original_band": "high",
+  "masld_band": "high",
+  "masld_low_cut": 1.3
+ },
+ {
+  "id": "paper example 2",
+  "input": {
+   "age": 35,
+   "ast": 75,
+   "alt": 100,
+   "platelets": 263
+  },
+  "fib4": 0.9980988593155894,
+  "original_band": "low",
+  "masld_band": "low",
+  "masld_low_cut": 1.3
+ },
+ {
+  "id": "age over 65",
+  "input": {
+   "age": 70,
+   "ast": 30,
+   "alt": 25,
+   "platelets": 230
+  },
+  "fib4": 1.826086956521739,
+  "original_band": "indeterminate",
+  "masld_band": "low",
+  "masld_low_cut": 2.0
+ },
+ {
+  "id": "exactly 1.45",
+  "input": {
+   "age": 29,
+   "ast": 50,
+   "alt": 100,
+   "platelets": 100
+  },
+  "fib4": 1.45,
+  "original_band": "indeterminate",
+  "masld_band": "indeterminate",
+  "masld_low_cut": 1.3
+ },
+ {
+  "id": "exactly 3.25",
+  "input": {
+   "age": 65,
+   "ast": 50,
+   "alt": 100,
+   "platelets": 100
+  },
+  "fib4": 3.25,
+  "original_band": "indeterminate",
+  "masld_band": "high",
+  "masld_low_cut": 1.3
+ },
+ {
+  "id": "exactly 1.3",
+  "input": {
+   "age": 26,
+   "ast": 50,
+   "alt": 100,
+   "platelets": 100
+  },
+  "fib4": 1.3,
+  "original_band": "low",
+  "masld_band": "indeterminate",
+  "masld_low_cut": 1.3
+ },
+ {
+  "id": "exactly 2.67",
+  "input": {
+   "age": 53.4,
+   "ast": 50,
+   "alt": 100,
+   "platelets": 100
+  },
+  "fib4": 2.67,
+  "original_band": "indeterminate",
+  "masld_band": "indeterminate",
+  "masld_low_cut": 1.3
+ },
+ {
+  "id": "exactly 2.0, age 66",
+  "input": {
+   "age": 66,
+   "ast": 100,
+   "alt": 100,
+   "platelets": 330
+  },
+  "fib4": 2.0,
+  "original_band": "indeterminate",
+  "masld_band": "indeterminate",
+  "masld_low_cut": 2.0
+ },
+ {
+  "id": "age 34",
+  "input": {
+   "age": 34,
+   "ast": 40,
+   "alt": 36,
+   "platelets": 210
+  },
+  "fib4": 1.0793650793650793,
+  "original_band": "low",
+  "masld_band": "low",
+  "masld_low_cut": 1.3
+ },
+ {
+  "id": "age 66 low",
+  "input": {
+   "age": 66,
+   "ast": 22,
+   "alt": 30,
+   "platelets": 260
+  },
+  "fib4": 1.0196066070480785,
+  "original_band": "low",
+  "masld_band": "low",
+  "masld_low_cut": 2.0
+ },
+ {
+  "id": "high",
+  "input": {
+   "age": 58,
+   "ast": 140,
+   "alt": 81,
+   "platelets": 95
+  },
+  "fib4": 9.497076023391813,
+  "original_band": "high",
+  "masld_band": "high",
+  "masld_low_cut": 1.3
+ },
+ {
+  "id": "mid",
+  "input": {
+   "age": 52,
+   "ast": 48,
+   "alt": 64,
+   "platelets": 180
+  },
+  "fib4": 1.7333333333333334,
+  "original_band": "indeterminate",
+  "masld_band": "indeterminate",
+  "masld_low_cut": 1.3
+ }
+]
